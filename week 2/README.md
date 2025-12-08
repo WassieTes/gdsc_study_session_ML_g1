@@ -60,7 +60,7 @@ Furnished and semi-furnished houses tend to cost more.
 
 Visualization graphs (scatter plots, heatmaps, feature importance) help interpret relationships.
 
-📈 Model Predictions
+📈 Model Predictions 
 
 The model predicts prices for houses in the test dataset by analyzing patterns learned during training.
 These are not future forecasts, but estimated prices based on house features.
